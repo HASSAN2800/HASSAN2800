@@ -23,15 +23,21 @@ I build web applications, backend services, and tools that connect systems.
 
 ## About
 
-I work across the PHP and JavaScript ecosystems, from Laravel and WordPress to React, Next.js, and Node.js. My projects include commerce, custom plugins, backend integrations, and workflow automation.
+I build web applications and backend services with Laravel, React, Next.js, and Node.js, with a focus on hosting platforms, integrations, and workflow automation.
 
 I care about maintainable code, clear interfaces, and testing changes against the workflows people actually use.
 
 ## Areas of work
 
-- **Web & commerce** — Full-stack applications, WordPress and WooCommerce extensions, and responsive interfaces, including Persian and RTL experiences.
+- **Web applications** — Full-stack products and responsive interfaces, including Persian and RTL experiences.
 - **Backend & integrations** — APIs, data flows, service integrations, and database-backed features.
 - **Automation & delivery** — n8n workflows, LLM integrations, Docker deployments, and CI/CD.
+
+## Featured project
+
+**[n8ni](https://n8ni.ir) — Automation platform & n8n hosting**
+
+I built n8ni, a Persian-language platform for n8n workflows, hosting, and automation services. Customers can access purchased workflows and manage their hosting subscriptions from a single dashboard.
 
 ## Technologies
 
@@ -40,7 +46,6 @@ I care about maintainable code, clear interfaces, and testing changes against th
 | Languages | PHP, TypeScript, JavaScript |
 | Web | HTML, CSS, React, Next.js |
 | Backend | Laravel, Node.js, REST APIs, Medusa.js |
-| CMS & commerce | WordPress, WooCommerce |
 | Data | PostgreSQL, Redis |
 | Infrastructure | Docker, Linux, Git, GitHub Actions |
 | Automation | n8n, webhooks, LLM APIs |
