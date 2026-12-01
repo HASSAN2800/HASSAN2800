@@ -6,7 +6,7 @@
 
 I build web applications, backend services, and tools that connect systems.
 
-[Website](https://n8ni.ir) &nbsp; · &nbsp; [Email](mailto:shofetelyass@gmail.com) &nbsp; · &nbsp; [Open-source contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHASSAN2800&type=pullrequests)
+[Website](https://n8ni.ir) &nbsp; · &nbsp; [Email](mailto:shofetelyass@gmail.com)
 
 <br>
 
@@ -44,14 +44,6 @@ I care about maintainable code, clear interfaces, and testing changes against th
 | Data | PostgreSQL, Redis |
 | Infrastructure | Docker, Linux, Git, GitHub Actions |
 | Automation | n8n, webhooks, LLM APIs |
-
-## Open source
-
-**[eslint-plugin-es-x · PR #403](https://github.com/eslint-community/eslint-plugin-es-x/pull/403)** &nbsp; `Merged`
-
-Replaced a custom internal lint rule with ESLint and typescript-eslint configuration for ignored bindings. Verified JavaScript and TypeScript behavior, with 9,940 project tests passing.
-
-[View merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHASSAN2800&type=pullrequests)
 
 ---
 
