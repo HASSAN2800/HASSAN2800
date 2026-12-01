@@ -48,3 +48,7 @@ I care about maintainable code, clear interfaces, and testing changes against th
 ---
 
 Interested in collaborating on developer tools, backend integrations, and workflow automation? [Get in touch](mailto:shofetelyass@gmail.com).
+
+<p align="center">
+  <img src="./assets/workshop.svg" alt="Animated development workshop connecting interfaces, backend systems and automation" width="960" />
+</p>
