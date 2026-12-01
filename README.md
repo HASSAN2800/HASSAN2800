@@ -1,55 +1,58 @@
 <div align="center">
 
-# Hi, I’m Hassan 👋
+# Hassan
 
-### Independent Software Engineer
+**Software Engineer · Web Applications · Backend Systems · Automation**
 
-**I build developer tools, reliable backends, and AI-powered software.**
+I build web applications, backend services, and tools that connect systems.
 
-Focused on useful products, thoughtful architecture, and open-source collaboration.
+[Website](https://n8ni.ir) &nbsp; · &nbsp; [Email](mailto:shofetelyass@gmail.com) &nbsp; · &nbsp; [Open-source contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHASSAN2800&type=pullrequests)
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+<br>
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
 
 ---
 
-## What I work on
+## About
 
-- **Full-stack engineering:** building modern applications with TypeScript, React, Next.js, and Node.js.
-- **Backend systems:** designing APIs, data flows, and services with PostgreSQL and Redis.
-- **AI & automation:** integrating LLMs, building AI agents, and connecting workflows with n8n.
-- **Delivery & reliability:** containerization, deployment workflows, maintainable code, and practical testing.
+I work across the PHP and JavaScript ecosystems, from Laravel and WordPress to React, Next.js, and Node.js. My projects include commerce, custom plugins, backend integrations, and workflow automation.
 
-## Tech stack
+I care about maintainable code, clear interfaces, and testing changes against the workflows people actually use.
 
-| Area | Tools & technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript |
-| Frontend | React, Next.js |
-| Backend | Node.js, REST APIs, Medusa.js |
+## Areas of work
+
+- **Web & commerce** — Full-stack applications, WordPress and WooCommerce extensions, and responsive interfaces, including Persian and RTL experiences.
+- **Backend & integrations** — APIs, data flows, service integrations, and database-backed features.
+- **Automation & delivery** — n8n workflows, LLM integrations, Docker deployments, and CI/CD.
+
+## Technologies
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | PHP, TypeScript, JavaScript |
+| Web | HTML, CSS, React, Next.js |
+| Backend | Laravel, Node.js, REST APIs, Medusa.js |
+| CMS & commerce | WordPress, WooCommerce |
 | Data | PostgreSQL, Redis |
-| Infrastructure | Docker, Git, CI/CD |
-| AI & automation | LLM APIs, AI agents, n8n |
+| Infrastructure | Docker, Linux, Git, GitHub Actions |
+| Automation | n8n, webhooks, LLM APIs |
 
-## Open-source direction
+## Open source
 
-I want to publish practical tools that other developers can understand, run, and improve:
+**[eslint-plugin-es-x · PR #403](https://github.com/eslint-community/eslint-plugin-es-x/pull/403)** &nbsp; `Merged`
 
-- TypeScript utilities and backend integrations
-- Webhook and automation tooling
-- AI-agent building blocks and examples
-- Reusable patterns for deploying full-stack services
+Replaced a custom internal lint rule with ESLint and typescript-eslint configuration for ignored bindings. Verified JavaScript and TypeScript behavior, with 9,940 project tests passing.
 
-> I value clear documentation, tests, and real-world usefulness over inflated activity metrics.
+[View merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHASSAN2800&type=pullrequests)
 
-## Let’s collaborate
+---
 
-I’m interested in **developer tooling**, **backend engineering**, **AI automation**, and well-scoped open-source contributions.
-
-You can connect with me here on [GitHub](https://github.com/HASSAN2800).
-
-<!-- Featured repositories will be added as public projects are released. -->
+Interested in collaborating on developer tools, backend integrations, and workflow automation? [Get in touch](mailto:shofetelyass@gmail.com).
